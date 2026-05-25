@@ -1,0 +1,851 @@
+Product,Issue,Channel,Company Response,Timely Response,Consumer Disputed,Sentiment Score,High Severity,Days to Close
+Credit card,Identity theft,Phone,Closed with explanation,Yes,Yes,-0.4009889242782261,1,11
+Checking or savings account,Identity theft,Phone,Closed with explanation,Yes,Yes,-0.7219290548241518,1,1
+Mortgage,Incorrect information,Web,Closed with explanation,Yes,No,-0.09824429545882707,0,6
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,Yes,-0.5241532855805132,0,6
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.18258922109523465,0,1
+Credit card,Payment issue,Web,Closed with explanation,No,No,-0.2027680208011015,1,26
+Checking or savings account,Account closure,Web,Closed with explanation,Yes,No,-0.610553305030349,0,13
+Credit card,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.86246128007343,1,11
+Checking or savings account,Customer service delay,Phone,Closed with monetary relief,Yes,Yes,-0.7514122055734332,1,6
+Debt collection,Fraud alert,Web,Closed with explanation,Yes,No,-0.5049938026253924,1,14
+Debt collection,Payment issue,Web,Closed with monetary relief,Yes,No,-0.3885982493863884,0,15
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.35797741363147945,0,1
+Money transfer,Incorrect information,Web,Closed with monetary relief,Yes,Yes,-0.6440384646943651,0,5
+Money transfer,Customer service delay,Web,Closed with non-monetary relief,Yes,Yes,-0.5267013881564704,0,12
+Debt collection,Fee dispute,Web,Closed with explanation,Yes,No,-0.2789311335045017,0,9
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,No,-0.4187085707998422,0,10
+Credit reporting,Customer service delay,Web,In progress,No,Yes,-1.0,1,25
+Credit card,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.6961666315474694,1,9
+Checking or savings account,Payment issue,Email,Closed with explanation,Yes,No,-0.19015233270966875,0,3
+Credit card,Fraud alert,Web,Closed with explanation,Yes,No,-0.9377287180313651,1,5
+Checking or savings account,Fraud alert,Web,Closed with explanation,Yes,No,-0.9549528912942651,1,10
+Credit reporting,Incorrect information,Referral,Closed with explanation,Yes,Yes,-0.25475586783127924,0,1
+Debt collection,Fraud alert,Web,Closed with explanation,Yes,No,-0.6376281293803783,1,11
+Credit card,Incorrect information,Phone,Closed with non-monetary relief,No,No,-0.6132059331788378,1,27
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,No,0.09778588267474159,0,10
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.21878972898136279,0,10
+Credit reporting,Fraud alert,Web,Closed with explanation,Yes,No,-0.7185044102593849,1,9
+Debt collection,Fraud alert,Phone,Closed with explanation,Yes,No,-0.5498398365363985,1,3
+Credit card,Unauthorized transaction,Web,Closed with explanation,No,No,-0.7036310684782042,1,29
+Checking or savings account,Identity theft,Web,In progress,No,No,-0.9832304923364172,1,18
+Debt collection,Incorrect information,Web,Closed with explanation,No,No,-0.662125784688272,1,26
+Credit reporting,Identity theft,Web,Closed with explanation,No,No,-0.5200677016379336,1,31
+Credit card,Incorrect information,Phone,Closed with non-monetary relief,No,No,-0.32638855528654853,1,45
+Debt collection,Fraud alert,Phone,Closed with non-monetary relief,No,Yes,-0.8854780514890171,1,24
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7632636477894641,1,13
+Checking or savings account,Payment issue,Phone,Closed with explanation,Yes,Yes,-0.36906275842308467,0,4
+Credit reporting,Fraud alert,Phone,In progress,Yes,No,-0.8588287515444131,1,12
+Mortgage,Unauthorized transaction,Web,In progress,No,No,-0.9380711376933863,1,24
+Checking or savings account,Incorrect information,Web,Closed with monetary relief,Yes,No,0.05931748728303193,0,13
+Mortgage,Incorrect information,Web,Closed with monetary relief,Yes,Yes,-0.3434833372449052,0,11
+Mortgage,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.25822128705640757,0,1
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.8855620762515082,1,10
+Checking or savings account,Fraud alert,Web,Closed with explanation,No,No,-0.31935596412511547,1,19
+Mortgage,Fraud alert,Referral,Closed with explanation,No,No,-0.6325619517435921,1,22
+Checking or savings account,Incorrect information,Referral,Closed with explanation,Yes,No,-0.36431628336838867,0,4
+Credit reporting,Fee dispute,Phone,Closed with non-monetary relief,Yes,Yes,-0.17064953477041714,0,11
+Money transfer,Payment issue,Web,Closed with non-monetary relief,Yes,No,-0.4322434887745329,0,13
+Debt collection,Customer service delay,Web,Closed with non-monetary relief,Yes,No,-0.3863312868892087,0,6
+Credit card,Unauthorized transaction,Referral,Closed with explanation,Yes,No,-0.6267209684017476,0,10
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.23021124390748277,0,11
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,No,-0.5781193272302028,0,6
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.6630491933483975,1,9
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.9524266131005846,1,6
+Debt collection,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.7044431526381736,1,6
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.6761024356296459,1,10
+Credit card,Fee dispute,Web,In progress,Yes,No,-0.29621780436549994,0,8
+Checking or savings account,Fraud alert,Email,Closed with explanation,Yes,No,-0.18323621019722647,1,4
+Credit reporting,Identity theft,Web,Closed with explanation,No,No,-0.25444729602775873,1,21
+Credit card,Account closure,Web,Closed with explanation,Yes,Yes,-0.41797856581348175,0,17
+Credit card,Customer service delay,Phone,Closed with explanation,No,No,-0.8668559696849542,1,35
+Money transfer,Fee dispute,Web,Closed with explanation,Yes,No,-0.7611522869818106,1,14
+Money transfer,Fee dispute,Phone,Closed with explanation,Yes,No,-0.34874151206763604,0,8
+Debt collection,Identity theft,Referral,Closed with explanation,Yes,Yes,-0.7511290483891443,1,10
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.17772352587459456,0,8
+Credit reporting,Fee dispute,Web,Closed with explanation,No,Yes,-0.19510977209956457,1,32
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.7339820430397861,1,1
+Money transfer,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.8588117854452371,1,7
+Mortgage,Identity theft,Web,Closed with explanation,Yes,No,-0.6920164209367564,1,3
+Checking or savings account,Incorrect information,Referral,Closed with explanation,Yes,Yes,-0.5772618284093858,0,4
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.1784659681000666,0,8
+Checking or savings account,Customer service delay,Web,Closed with explanation,No,No,-0.5769587319257992,1,24
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,No,-0.9136458549276526,1,14
+Mortgage,Customer service delay,Web,Closed with explanation,Yes,No,0.18893139402925696,0,13
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,No,-0.5351774922182064,0,2
+Checking or savings account,Fee dispute,Web,Closed with monetary relief,Yes,No,-0.33143160616457157,0,3
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.3277173885924061,0,17
+Credit card,Identity theft,Web,Closed with explanation,Yes,Yes,-0.9361542165892385,1,5
+Checking or savings account,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.3850903618128387,0,7
+Checking or savings account,Incorrect information,Email,Closed with non-monetary relief,Yes,No,-0.3297798749701486,0,3
+Money transfer,Fraud alert,Web,Closed with explanation,Yes,Yes,-0.883182197570204,1,1
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.46585915167535596,0,1
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.40848972578853426,0,5
+Credit card,Customer service delay,Phone,Closed with explanation,Yes,No,-0.41150268947667046,0,6
+Debt collection,Identity theft,Web,Closed with monetary relief,No,Yes,-0.7592184510065041,1,25
+Credit reporting,Fee dispute,Web,Closed with non-monetary relief,Yes,Yes,-0.2553314858292087,0,5
+Credit reporting,Payment issue,Web,Closed with non-monetary relief,Yes,No,-0.8691498884426849,1,2
+Mortgage,Incorrect information,Phone,Closed with explanation,Yes,No,-0.2509426605159626,0,1
+Money transfer,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.6187608622013405,1,5
+Credit reporting,Payment issue,Referral,Closed with non-monetary relief,Yes,No,-0.18071940402938108,0,3
+Checking or savings account,Fraud alert,Phone,Closed with non-monetary relief,Yes,No,-0.764769984470409,1,3
+Debt collection,Account closure,Web,Closed with monetary relief,Yes,No,-0.4007756232263118,0,17
+Credit card,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.29295224247502616,0,7
+Checking or savings account,Fraud alert,Web,Closed with explanation,Yes,No,-0.6737452492948257,1,11
+Credit reporting,Identity theft,Phone,Closed with explanation,Yes,No,-0.39763520960654475,1,5
+Money transfer,Identity theft,Web,Closed with explanation,No,No,-0.7666260210507133,1,31
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.6929050500624402,1,1
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.8423019243272651,1,1
+Checking or savings account,Account closure,Web,Closed with explanation,No,Yes,-0.05625053721311718,1,31
+Checking or savings account,Customer service delay,Web,In progress,Yes,No,0.0676063527799664,0,8
+Checking or savings account,Customer service delay,Web,Closed with non-monetary relief,Yes,Yes,-0.5578607848518397,0,5
+Credit reporting,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.35093955380056907,0,1
+Checking or savings account,Account closure,Referral,In progress,Yes,No,-0.7665382029117989,1,16
+Checking or savings account,Account closure,Phone,Closed with explanation,Yes,No,-0.32679870462962357,0,2
+Checking or savings account,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.7076780955579525,1,6
+Credit reporting,Fee dispute,Phone,Closed with explanation,Yes,Yes,-0.20765569808758788,0,6
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.4282335153903438,0,7
+Debt collection,Incorrect information,Web,Closed with explanation,Yes,No,-0.757303044599108,1,16
+Credit reporting,Payment issue,Web,In progress,Yes,Yes,-0.3890323285819636,0,13
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,No,-0.8735645013053712,1,11
+Checking or savings account,Fee dispute,Email,Closed with explanation,Yes,No,-0.30299713877655643,0,3
+Credit card,Fraud alert,Web,Closed with non-monetary relief,Yes,Yes,-0.6385528637646698,1,12
+Credit reporting,Customer service delay,Web,Closed with non-monetary relief,Yes,No,-0.699956458646963,1,8
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.771575979066617,1,1
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.6560058672434912,1,11
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.17417440169143783,0,4
+Checking or savings account,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.4801395354906859,0,5
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.5678640229840112,0,11
+Checking or savings account,Fraud alert,Referral,Closed with monetary relief,Yes,No,-0.49985868290826296,1,10
+Credit card,Payment issue,Web,In progress,No,Yes,-0.2768916274081794,1,27
+Checking or savings account,Fraud alert,Referral,Closed with explanation,Yes,No,-0.7094932369255972,1,11
+Debt collection,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.4542790945837557,0,6
+Checking or savings account,Customer service delay,Web,Closed with monetary relief,Yes,No,-0.20272530775510417,0,8
+Credit card,Fraud alert,Referral,Closed with explanation,Yes,Yes,-0.6802518425738981,1,13
+Money transfer,Customer service delay,Email,Closed with explanation,Yes,No,0.0017355496686199956,0,6
+Debt collection,Identity theft,Phone,Closed with explanation,Yes,No,-0.8808448361030058,1,6
+Credit card,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.4583243729728275,0,9
+Credit card,Customer service delay,Web,In progress,Yes,Yes,-0.31376262436561997,0,6
+Money transfer,Payment issue,Web,Closed with explanation,No,Yes,-0.34005147002886654,1,28
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,Yes,-0.5329729105535642,0,13
+Checking or savings account,Identity theft,Referral,Closed with non-monetary relief,No,Yes,-0.4390789804824349,1,23
+Credit reporting,Account closure,Phone,Closed with explanation,Yes,No,-0.12859875168078522,0,16
+Checking or savings account,Fee dispute,Web,Closed with explanation,No,No,-0.2813923062260228,1,27
+Credit reporting,Fraud alert,Web,Closed with explanation,Yes,No,-0.7079504734897113,1,16
+Checking or savings account,Incorrect information,Phone,Closed with explanation,No,No,0.1564637822096691,1,23
+Debt collection,Incorrect information,Web,Closed with explanation,Yes,No,-0.30824284063384577,0,13
+Debt collection,Fee dispute,Phone,Closed with non-monetary relief,Yes,No,-0.018281842150993488,0,11
+Checking or savings account,Fee dispute,Referral,Closed with explanation,No,Yes,-0.060437848037994346,1,21
+Checking or savings account,Customer service delay,Phone,Closed with explanation,Yes,No,-0.5041362236752233,0,8
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.3901479159094188,0,15
+Money transfer,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.5571440674921267,0,8
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.6841412433451812,1,9
+Debt collection,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7832478864063677,1,17
+Credit card,Identity theft,Web,Closed with explanation,Yes,No,-1.0,1,11
+Checking or savings account,Customer service delay,Web,Closed with explanation,No,Yes,-0.3939517172899214,1,25
+Mortgage,Fraud alert,Web,Closed with explanation,No,Yes,-0.7578966538855191,1,27
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.567745916869351,1,28
+Debt collection,Fee dispute,Phone,Closed with explanation,Yes,Yes,-0.30283491927164713,0,11
+Debt collection,Payment issue,Web,Closed with explanation,Yes,No,-0.38963790815464244,0,1
+Checking or savings account,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.8085535166197784,1,1
+Credit reporting,Incorrect information,Phone,Closed with non-monetary relief,Yes,Yes,-0.6820742743510111,1,7
+Credit card,Identity theft,Web,Closed with explanation,Yes,No,-0.8330314017191194,1,8
+Credit card,Payment issue,Web,Closed with explanation,Yes,Yes,-0.6203888023747797,0,6
+Credit reporting,Customer service delay,Phone,Closed with explanation,Yes,Yes,-0.21415469521935954,0,12
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.5651536271933443,1,11
+Credit card,Customer service delay,Web,Closed with non-monetary relief,Yes,No,-0.05193739056993635,0,4
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.6268833539666369,0,10
+Money transfer,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.035389639175829324,0,10
+Credit card,Identity theft,Email,Closed with explanation,Yes,No,-0.8417703689816028,1,1
+Debt collection,Customer service delay,Phone,Closed with explanation,Yes,No,-0.4961315635456068,0,13
+Mortgage,Customer service delay,Web,Closed with non-monetary relief,No,Yes,-0.39344250918077933,1,18
+Money transfer,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.33143275529214267,0,9
+Checking or savings account,Incorrect information,Email,Closed with explanation,No,No,-0.31953596289733627,1,24
+Mortgage,Payment issue,Web,Closed with explanation,Yes,No,-0.6907235541730175,1,13
+Debt collection,Account closure,Email,Closed with explanation,Yes,Yes,-0.48156274614553873,0,1
+Credit card,Fee dispute,Web,Closed with explanation,Yes,No,-0.43367651225788617,0,6
+Checking or savings account,Customer service delay,Web,Closed with explanation,No,No,-0.30273197103235794,1,27
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.474166381468261,0,7
+Credit card,Payment issue,Web,Closed with explanation,No,No,-0.16008135807140447,1,27
+Mortgage,Payment issue,Web,Closed with monetary relief,Yes,Yes,-0.11403612398299606,0,2
+Checking or savings account,Customer service delay,Email,Closed with explanation,Yes,No,-0.5957637761832032,0,9
+Credit reporting,Fee dispute,Referral,Closed with monetary relief,Yes,No,-0.3017362287884078,0,13
+Checking or savings account,Identity theft,Phone,Closed with monetary relief,Yes,No,-0.38797643224773704,1,2
+Checking or savings account,Fraud alert,Email,Closed with explanation,No,Yes,-0.6228742682919344,1,28
+Credit reporting,Customer service delay,Referral,Closed with explanation,Yes,No,-0.4066239832360341,0,11
+Debt collection,Payment issue,Phone,Closed with explanation,Yes,Yes,-0.6431060208548485,0,1
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.1559163615672715,0,13
+Credit reporting,Payment issue,Web,Closed with non-monetary relief,Yes,No,-0.713497392023263,1,1
+Credit reporting,Payment issue,Web,Closed with non-monetary relief,Yes,No,-0.1978571384511764,0,9
+Credit card,Identity theft,Web,Closed with non-monetary relief,Yes,Yes,-1.0,1,7
+Credit card,Incorrect information,Phone,Closed with explanation,Yes,No,-0.687510752776881,1,12
+Mortgage,Account closure,Web,Closed with monetary relief,Yes,No,-0.6443282345482912,0,9
+Credit reporting,Incorrect information,Email,Closed with explanation,Yes,No,-0.41994611936450227,0,5
+Money transfer,Fraud alert,Phone,Closed with non-monetary relief,Yes,Yes,-1.0,1,16
+Debt collection,Identity theft,Web,Closed with explanation,Yes,No,-0.8507879227900867,1,14
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,Yes,-0.4978935485762964,0,10
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7837980284018801,1,1
+Credit reporting,Payment issue,Email,Closed with explanation,Yes,No,0.022648195378345726,0,5
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.8709906578369969,1,6
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,No,-0.3418199676177857,0,4
+Checking or savings account,Customer service delay,Web,Closed with explanation,No,No,-1.0,1,27
+Credit card,Customer service delay,Email,Closed with monetary relief,Yes,No,-0.7192028453820182,1,7
+Credit reporting,Identity theft,Web,Closed with monetary relief,Yes,No,-0.806694254723688,1,3
+Debt collection,Incorrect information,Web,Closed with non-monetary relief,No,Yes,-0.7121550635214189,1,24
+Money transfer,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.7339082120423924,1,6
+Checking or savings account,Fee dispute,Phone,Closed with monetary relief,Yes,No,-0.5386374705219079,0,1
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.6867411349125686,1,20
+Money transfer,Payment issue,Email,Closed with non-monetary relief,Yes,No,-0.3603609539485844,0,7
+Credit card,Fee dispute,Referral,Closed with non-monetary relief,Yes,No,-0.39199034160689805,0,4
+Checking or savings account,Customer service delay,Web,In progress,Yes,No,-0.5560064700988346,0,12
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.6962829285182279,1,7
+Checking or savings account,Account closure,Email,Closed with explanation,No,Yes,-0.48452614044557113,1,16
+Mortgage,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7012262890232499,1,15
+Checking or savings account,Identity theft,Web,Closed with monetary relief,No,Yes,-0.9272166392498256,1,24
+Credit reporting,Unauthorized transaction,Web,In progress,Yes,No,-0.42210700749408236,0,1
+Credit reporting,Payment issue,Web,Closed with non-monetary relief,Yes,Yes,-0.6608271262542462,1,1
+Debt collection,Customer service delay,Phone,Closed with explanation,Yes,No,-0.6810986675805959,1,9
+Credit reporting,Incorrect information,Web,Closed with explanation,No,No,-0.45367436380151893,1,28
+Checking or savings account,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.8063877402859624,1,3
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.5405774572783799,0,13
+Credit reporting,Payment issue,Web,Closed with non-monetary relief,Yes,No,0.1377539711837208,0,4
+Credit reporting,Fee dispute,Web,Closed with explanation,Yes,No,-0.23960668569461202,0,4
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.8733103094871272,1,3
+Credit card,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.2654310028808808,0,11
+Credit card,Unauthorized transaction,Web,In progress,Yes,No,-0.9912345600180426,1,15
+Checking or savings account,Account closure,Web,Closed with non-monetary relief,Yes,No,-0.6544443752912343,1,12
+Money transfer,Fraud alert,Web,Closed with monetary relief,Yes,No,-0.7875886550902924,1,3
+Money transfer,Incorrect information,Web,Closed with explanation,Yes,No,-0.5031008696605853,0,6
+Debt collection,Fraud alert,Web,Closed with non-monetary relief,No,No,-0.7401092113087387,1,27
+Debt collection,Payment issue,Referral,Closed with monetary relief,Yes,No,-0.33655482591111036,0,1
+Money transfer,Identity theft,Web,Closed with explanation,Yes,No,-0.9068680036199417,1,10
+Credit reporting,Fee dispute,Phone,Closed with explanation,Yes,No,-0.2142776850484294,0,1
+Credit reporting,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.400165581748646,0,3
+Debt collection,Account closure,Web,Closed with monetary relief,Yes,Yes,-0.21280844320504372,0,4
+Credit reporting,Unauthorized transaction,Phone,Closed with explanation,Yes,Yes,-0.6790275556658676,1,10
+Credit card,Account closure,Web,Closed with non-monetary relief,No,Yes,-0.08552867570398276,1,24
+Debt collection,Fraud alert,Web,Closed with explanation,Yes,Yes,-1.0,1,14
+Debt collection,Unauthorized transaction,Web,Closed with explanation,Yes,Yes,-0.2798936113837099,0,18
+Credit reporting,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.8963677320213537,1,7
+Checking or savings account,Incorrect information,Phone,Closed with monetary relief,Yes,No,-0.7240053873920412,1,7
+Credit card,Payment issue,Web,Closed with explanation,Yes,No,-0.6258048378390092,0,17
+Credit reporting,Customer service delay,Web,Closed with explanation,No,Yes,-0.09769928657569388,1,33
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.41618730074131105,0,1
+Credit card,Identity theft,Web,Closed with explanation,No,No,-0.656735974423268,1,23
+Mortgage,Payment issue,Web,Closed with explanation,Yes,No,0.018702211491488763,0,5
+Debt collection,Account closure,Web,Closed with explanation,Yes,No,-0.5240369783551887,0,6
+Credit card,Incorrect information,Referral,Closed with explanation,Yes,No,-0.09175474344971479,0,6
+Checking or savings account,Payment issue,Web,Closed with explanation,No,Yes,-0.9618176624655059,1,30
+Credit card,Fee dispute,Web,Closed with monetary relief,No,No,-0.7250110056527702,1,23
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.6680568042159537,1,7
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.4018633926645737,0,13
+Credit reporting,Unauthorized transaction,Referral,Closed with monetary relief,Yes,No,-0.8486216529556927,1,8
+Mortgage,Payment issue,Web,In progress,No,No,-0.9471037845300412,1,20
+Credit reporting,Fraud alert,Web,Closed with explanation,Yes,No,-0.8550314029898884,1,4
+Checking or savings account,Incorrect information,Phone,Closed with explanation,Yes,No,-0.5200347045397306,0,1
+Money transfer,Customer service delay,Web,Closed with explanation,Yes,No,-0.5933151792617501,0,23
+Checking or savings account,Fraud alert,Phone,Closed with explanation,Yes,No,-0.6728151014709365,1,1
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.5337146774734233,0,12
+Checking or savings account,Customer service delay,Phone,Closed with explanation,No,No,-0.6303460797055699,1,23
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,No,-0.34418733039853805,0,15
+Money transfer,Payment issue,Email,Closed with monetary relief,Yes,Yes,-0.4249146236010917,0,12
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.6033477676214394,0,6
+Checking or savings account,Fee dispute,Phone,Closed with explanation,Yes,No,-0.03389238383843235,0,7
+Mortgage,Incorrect information,Web,Closed with non-monetary relief,Yes,Yes,-0.2482511936389073,0,10
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.15788195500188085,0,15
+Credit card,Fee dispute,Web,In progress,Yes,Yes,-0.6329695498783525,0,13
+Credit reporting,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,No,-0.44088864861026145,0,1
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.2566621160818604,0,8
+Debt collection,Customer service delay,Phone,Closed with monetary relief,Yes,No,-0.3885823117113445,0,17
+Checking or savings account,Payment issue,Web,Closed with non-monetary relief,Yes,No,-0.5084787646289415,0,7
+Credit reporting,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.6026854845869993,1,11
+Checking or savings account,Identity theft,Phone,Closed with explanation,No,Yes,-0.6918510447836783,1,35
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.7028837805951249,1,2
+Debt collection,Unauthorized transaction,Referral,Closed with non-monetary relief,Yes,No,-0.6750678124489932,1,7
+Debt collection,Unauthorized transaction,Web,In progress,No,No,-0.8725647522057378,1,27
+Checking or savings account,Identity theft,Web,Closed with non-monetary relief,No,No,-1.0,1,29
+Credit card,Payment issue,Phone,Closed with explanation,No,Yes,0.00694678191727488,1,32
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.028973747800524752,0,7
+Money transfer,Fraud alert,Phone,Closed with explanation,Yes,Yes,-0.8781929405675315,1,1
+Mortgage,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.9875161912812401,1,25
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.5242101784919673,0,4
+Debt collection,Fraud alert,Web,Closed with explanation,No,Yes,-0.6488328092229546,1,22
+Checking or savings account,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.6200176240585111,0,1
+Mortgage,Payment issue,Referral,Closed with monetary relief,Yes,No,-0.49593465240402546,0,8
+Credit card,Unauthorized transaction,Web,Closed with monetary relief,Yes,No,-1.0,1,4
+Checking or savings account,Payment issue,Phone,Closed with explanation,Yes,No,-0.33952287872798537,0,10
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.2212472078608212,0,9
+Credit reporting,Account closure,Referral,Closed with explanation,Yes,Yes,-0.5079751977546706,0,6
+Credit card,Payment issue,Web,Closed with explanation,Yes,No,-0.07623011819247183,0,3
+Credit reporting,Fee dispute,Phone,Closed with explanation,Yes,No,-0.10986024366968519,0,4
+Mortgage,Customer service delay,Phone,Closed with non-monetary relief,No,Yes,-0.35956270706746896,1,17
+Credit card,Fraud alert,Phone,Closed with monetary relief,Yes,Yes,-0.9653691204366246,1,6
+Debt collection,Incorrect information,Web,Closed with explanation,Yes,No,-0.5849203263787925,0,6
+Mortgage,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.4563373816701425,0,9
+Credit reporting,Account closure,Web,Closed with explanation,Yes,No,-0.6047326137263764,0,7
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.3153793324941027,0,6
+Checking or savings account,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.8057525145610149,1,10
+Credit card,Incorrect information,Web,Closed with explanation,Yes,No,-0.2968677356542183,0,10
+Mortgage,Incorrect information,Web,Closed with explanation,Yes,No,-0.925031954490189,1,11
+Credit reporting,Account closure,Web,Closed with explanation,Yes,No,-0.23576968760034295,0,17
+Credit reporting,Account closure,Web,Closed with explanation,Yes,No,-0.43910248124130236,0,10
+Credit reporting,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.20082274643454778,0,6
+Money transfer,Account closure,Web,In progress,Yes,No,-0.9255277923696515,1,14
+Credit card,Account closure,Phone,Closed with explanation,Yes,No,-0.24654636582414757,0,9
+Money transfer,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.4973612208737583,0,7
+Debt collection,Payment issue,Referral,Closed with non-monetary relief,Yes,No,-0.23754638665259317,0,1
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.9654906402776662,1,10
+Credit card,Incorrect information,Phone,Closed with explanation,Yes,No,-0.22124998910973923,0,10
+Credit card,Unauthorized transaction,Phone,Closed with non-monetary relief,Yes,Yes,-0.4579017139453563,0,11
+Credit reporting,Customer service delay,Referral,Closed with explanation,Yes,No,-0.5891360713465034,0,4
+Mortgage,Unauthorized transaction,Web,Closed with explanation,Yes,No,-1.0,1,9
+Checking or savings account,Payment issue,Phone,Closed with monetary relief,Yes,Yes,-0.7658143674485538,1,4
+Credit card,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.5134835619145466,0,1
+Credit card,Fraud alert,Email,Closed with explanation,Yes,No,-1.0,1,8
+Credit reporting,Fraud alert,Web,Closed with monetary relief,Yes,No,-0.5856741353545073,1,10
+Credit reporting,Payment issue,Web,Closed with non-monetary relief,Yes,No,-0.546731151461374,0,5
+Credit reporting,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.7286947319631003,1,8
+Debt collection,Unauthorized transaction,Web,Closed with monetary relief,Yes,Yes,-0.9730090216335716,1,3
+Debt collection,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.3562884360170665,0,7
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.3183046036981191,0,14
+Money transfer,Customer service delay,Email,Closed with monetary relief,Yes,Yes,-0.4022149240549261,0,14
+Checking or savings account,Incorrect information,Email,Closed with explanation,Yes,No,-0.58212884387798,0,1
+Credit card,Unauthorized transaction,Phone,Closed with explanation,No,No,-0.5006702854295836,1,20
+Mortgage,Fee dispute,Web,Closed with monetary relief,Yes,No,-0.25966171373659597,0,3
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.5288684341797563,0,11
+Credit card,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7048639796816045,1,3
+Mortgage,Incorrect information,Web,Closed with explanation,Yes,No,-0.4446081857251089,0,10
+Credit reporting,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.2885133033679632,0,10
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.7473856981569362,1,1
+Checking or savings account,Incorrect information,Web,In progress,No,Yes,-0.40839800055110204,1,27
+Debt collection,Payment issue,Web,Closed with explanation,Yes,No,-0.4047811424357714,0,1
+Debt collection,Payment issue,Web,In progress,No,No,-0.37498724280896917,1,27
+Money transfer,Unauthorized transaction,Web,Closed with explanation,Yes,Yes,-0.3424054891990955,0,10
+Credit reporting,Account closure,Phone,Closed with explanation,Yes,No,-0.6946058026904811,1,1
+Money transfer,Incorrect information,Web,Closed with non-monetary relief,Yes,Yes,-0.6504342963912055,1,18
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.8256093684003587,1,6
+Debt collection,Payment issue,Web,Closed with explanation,Yes,Yes,-0.7217497165880349,1,6
+Checking or savings account,Fee dispute,Email,Closed with non-monetary relief,No,Yes,-0.7335498444520994,1,28
+Mortgage,Fraud alert,Web,Closed with explanation,No,Yes,-0.5977870705136714,1,26
+Debt collection,Account closure,Web,Closed with monetary relief,Yes,No,-0.7295447304363221,1,10
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.8500978561527323,1,11
+Credit card,Fee dispute,Phone,Closed with explanation,Yes,Yes,0.15393322939996368,0,6
+Checking or savings account,Incorrect information,Web,Closed with non-monetary relief,No,Yes,-0.6058495291971422,1,32
+Credit card,Customer service delay,Referral,In progress,Yes,No,-0.714311158182401,1,11
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.4465744637192558,0,3
+Credit card,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.6245853312523438,1,28
+Mortgage,Fraud alert,Web,Closed with monetary relief,Yes,No,-0.745388893786488,1,12
+Debt collection,Payment issue,Web,Closed with explanation,Yes,Yes,-0.16714702637664794,0,5
+Checking or savings account,Unauthorized transaction,Web,In progress,Yes,No,-0.5451827475839577,0,10
+Credit card,Customer service delay,Phone,Closed with explanation,Yes,No,-0.9768610201615641,1,9
+Mortgage,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,No,-0.8121699389987869,1,8
+Money transfer,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.28695041209043926,0,2
+Debt collection,Fee dispute,Web,Closed with explanation,Yes,No,-0.461457022954253,0,10
+Credit card,Identity theft,Phone,In progress,Yes,No,-0.36266408068858114,1,12
+Checking or savings account,Fraud alert,Phone,Closed with explanation,Yes,No,-0.5438919777913266,1,1
+Credit card,Customer service delay,Phone,Closed with explanation,Yes,No,-0.4043864658073162,0,7
+Debt collection,Customer service delay,Phone,Closed with explanation,No,No,-0.39017817950692935,1,28
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.4445197046511457,0,11
+Credit reporting,Fraud alert,Referral,Closed with explanation,Yes,Yes,-0.5330709381842134,1,12
+Credit card,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-1.0,1,6
+Credit reporting,Customer service delay,Web,In progress,Yes,No,-0.3822811791513917,0,10
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.664920989442017,1,3
+Credit card,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.05913344350726385,0,9
+Money transfer,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.8970491619636972,1,1
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.5785923511325515,0,1
+Credit reporting,Incorrect information,Web,Closed with explanation,No,No,-0.1818242841834094,1,33
+Checking or savings account,Payment issue,Phone,Closed with explanation,Yes,No,-0.2974909084280275,0,7
+Checking or savings account,Payment issue,Web,In progress,Yes,No,-0.16635238133005117,0,13
+Mortgage,Incorrect information,Web,Closed with explanation,Yes,No,-0.6712463551500751,1,2
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.9112032203009437,1,6
+Credit reporting,Fraud alert,Web,Closed with explanation,Yes,No,-0.5052648269220179,1,2
+Credit reporting,Fraud alert,Web,Closed with explanation,Yes,No,-0.5676456939425144,1,9
+Checking or savings account,Fraud alert,Phone,Closed with monetary relief,Yes,Yes,-1.0,1,10
+Mortgage,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.7856525162098171,1,7
+Checking or savings account,Customer service delay,Referral,Closed with explanation,Yes,No,-0.1300998629906991,0,14
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.6381037597407352,0,4
+Credit card,Incorrect information,Web,Closed with explanation,Yes,No,-0.5892127779288103,0,9
+Money transfer,Fee dispute,Phone,Closed with non-monetary relief,No,No,-0.23426025135664225,1,19
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,No,-0.2924852685361572,0,19
+Credit card,Incorrect information,Referral,Closed with monetary relief,Yes,No,-0.7712653919335797,1,11
+Credit reporting,Payment issue,Web,Closed with explanation,No,Yes,-0.5118937126180593,1,30
+Mortgage,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7683494773759453,1,15
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.2603107449475893,0,9
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,No,0.15778266207409397,0,14
+Credit card,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.4801090224006961,0,9
+Credit card,Payment issue,Referral,Closed with non-monetary relief,Yes,No,-0.3379492594619571,0,22
+Checking or savings account,Fee dispute,Web,Closed with non-monetary relief,No,No,0.14357045555908993,1,20
+Checking or savings account,Customer service delay,Web,Closed with monetary relief,Yes,Yes,-0.3158039873572699,0,12
+Credit reporting,Account closure,Web,Closed with explanation,Yes,No,-0.6702991651398014,1,1
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.780628200181017,1,5
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.33096835791077234,1,9
+Credit reporting,Account closure,Web,Closed with explanation,No,No,-0.743335028550209,1,26
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,Yes,-0.44397173200240037,0,6
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,Yes,0.24899034184719393,0,2
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.460694686574353,0,9
+Debt collection,Payment issue,Web,Closed with non-monetary relief,Yes,Yes,-0.5720092554554351,0,7
+Credit card,Customer service delay,Referral,Closed with explanation,Yes,No,-0.34637658827073176,0,1
+Money transfer,Unauthorized transaction,Web,Closed with explanation,Yes,No,-1.0,1,11
+Credit card,Incorrect information,Web,Closed with explanation,Yes,No,-0.2347041127470883,0,14
+Credit reporting,Unauthorized transaction,Web,Closed with monetary relief,Yes,Yes,-0.5062893465051416,0,11
+Credit reporting,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.6298816092969534,0,15
+Checking or savings account,Customer service delay,Web,Closed with monetary relief,Yes,Yes,-0.4788218691662172,0,10
+Money transfer,Customer service delay,Web,Closed with explanation,No,No,-0.7978057368466095,1,27
+Mortgage,Customer service delay,Web,Closed with explanation,Yes,No,-0.638921943661607,0,1
+Money transfer,Payment issue,Web,Closed with explanation,Yes,No,-0.2574098987533773,0,13
+Debt collection,Incorrect information,Phone,Closed with explanation,No,No,-0.7321427053499644,1,21
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.41744801495691447,0,11
+Debt collection,Account closure,Web,Closed with monetary relief,Yes,No,-0.4160839886480735,0,1
+Checking or savings account,Customer service delay,Web,Closed with non-monetary relief,No,Yes,-0.4695860730198118,1,27
+Credit card,Fraud alert,Web,Closed with explanation,No,Yes,-0.5183707168031243,1,29
+Debt collection,Identity theft,Web,Closed with explanation,Yes,Yes,-0.7894337490306315,1,7
+Debt collection,Fraud alert,Web,Closed with explanation,Yes,Yes,-0.5507032023265482,1,14
+Debt collection,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.5901659370459851,0,13
+Credit reporting,Identity theft,Phone,Closed with explanation,Yes,No,-0.6600326103023109,1,1
+Money transfer,Identity theft,Web,Closed with explanation,Yes,No,-0.6298780759605515,1,12
+Credit reporting,Unauthorized transaction,Web,Closed with monetary relief,Yes,No,-0.17897907427260928,0,8
+Credit reporting,Fraud alert,Web,Closed with explanation,Yes,No,-0.5649085935581548,1,3
+Mortgage,Customer service delay,Phone,Closed with explanation,Yes,No,-0.17700149902845425,0,12
+Debt collection,Customer service delay,Email,Closed with explanation,Yes,No,-0.4920827356199726,0,2
+Credit card,Identity theft,Web,Closed with explanation,Yes,Yes,-0.7977474157460143,1,5
+Checking or savings account,Fraud alert,Referral,Closed with non-monetary relief,Yes,Yes,-0.5489128997867654,1,3
+Credit card,Customer service delay,Email,Closed with explanation,No,No,-0.5580670155288912,1,28
+Debt collection,Unauthorized transaction,Web,Closed with explanation,No,No,-0.6994062634112818,1,22
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.5114831405988912,0,6
+Money transfer,Customer service delay,Email,Closed with explanation,Yes,No,-0.8387682052933947,1,2
+Credit card,Account closure,Web,Closed with explanation,Yes,Yes,-0.35719292819946447,0,5
+Checking or savings account,Incorrect information,Referral,Closed with explanation,Yes,No,-0.31244932482211196,0,1
+Debt collection,Account closure,Web,Closed with explanation,Yes,No,-0.5229114193013775,0,1
+Checking or savings account,Payment issue,Web,Closed with non-monetary relief,Yes,No,0.037324324444799495,0,6
+Credit reporting,Customer service delay,Phone,Closed with non-monetary relief,Yes,No,-0.6169320145961816,0,12
+Checking or savings account,Payment issue,Phone,Closed with explanation,Yes,No,-0.15165217350605922,0,6
+Mortgage,Incorrect information,Web,Closed with non-monetary relief,Yes,Yes,0.0069927814975216385,0,16
+Mortgage,Fraud alert,Web,Closed with explanation,Yes,No,-0.6479738646969689,1,2
+Checking or savings account,Incorrect information,Web,Closed with explanation,No,Yes,-0.7151670703350048,1,27
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.6774914307058237,1,10
+Credit reporting,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.3216438392769816,0,14
+Debt collection,Account closure,Web,Closed with explanation,Yes,No,-0.724761529949503,1,4
+Credit card,Identity theft,Web,Closed with explanation,Yes,Yes,-1.0,1,5
+Credit reporting,Identity theft,Phone,Closed with explanation,No,Yes,-0.7460982863790089,1,15
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,Yes,-1.0,1,16
+Debt collection,Account closure,Web,Closed with explanation,Yes,Yes,-0.6367599027773021,0,9
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.5784804208838936,0,9
+Debt collection,Incorrect information,Web,Closed with explanation,No,Yes,-0.4264637905106533,1,32
+Debt collection,Incorrect information,Web,Closed with explanation,No,No,-0.47789497034927,1,27
+Credit reporting,Customer service delay,Web,Closed with non-monetary relief,No,No,-0.7634177987747979,1,30
+Credit card,Identity theft,Web,Closed with monetary relief,Yes,No,-0.9249553502326151,1,6
+Mortgage,Incorrect information,Web,Closed with non-monetary relief,No,Yes,-0.2962848491518023,1,25
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.6295497320878638,0,1
+Credit card,Payment issue,Web,Closed with monetary relief,Yes,No,-0.6077399649979609,0,16
+Mortgage,Fee dispute,Referral,Closed with non-monetary relief,Yes,No,-0.5478833987666416,0,4
+Checking or savings account,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.8869447921316441,1,9
+Mortgage,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.2312729466780668,0,8
+Credit card,Customer service delay,Web,Closed with non-monetary relief,No,No,-0.37420189533284753,1,27
+Credit card,Incorrect information,Web,Closed with non-monetary relief,Yes,Yes,-0.7212488939217417,1,20
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.7627111532919013,1,6
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-1.0,1,3
+Checking or savings account,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.5333512905397672,0,1
+Credit card,Fee dispute,Phone,Closed with explanation,Yes,No,-0.4900638383230411,0,13
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.361937180062681,1,23
+Debt collection,Incorrect information,Web,Closed with explanation,No,Yes,-0.40429826641798616,1,28
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.6358437868184966,0,10
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7907675046953445,1,9
+Credit card,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-1.0,1,4
+Checking or savings account,Incorrect information,Web,Closed with monetary relief,Yes,Yes,-0.7385158862582613,1,6
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,No,-0.713472874203384,1,9
+Credit reporting,Customer service delay,Email,Closed with explanation,No,No,-0.4959366118605882,1,29
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.2639626814316521,0,10
+Checking or savings account,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.3946029805262593,0,9
+Debt collection,Payment issue,Web,Closed with explanation,Yes,No,-0.4026700914660807,0,10
+Credit reporting,Incorrect information,Web,Closed with non-monetary relief,No,Yes,-0.6196542163169637,1,30
+Money transfer,Unauthorized transaction,Web,Closed with explanation,Yes,Yes,-0.9603539705020755,1,10
+Credit card,Fraud alert,Web,Closed with explanation,Yes,No,-0.6066451049554759,1,9
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.5660547561231689,0,4
+Checking or savings account,Fee dispute,Email,Closed with explanation,Yes,No,-0.38345532815917616,0,11
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.6714161970131478,1,7
+Credit reporting,Incorrect information,Email,Closed with explanation,Yes,No,-0.33636674423154517,0,6
+Credit card,Fraud alert,Web,Closed with explanation,No,No,-0.8698302147572863,1,22
+Debt collection,Identity theft,Web,Closed with explanation,Yes,No,-1.0,1,6
+Credit card,Incorrect information,Web,Closed with explanation,Yes,No,-0.5955608131717776,0,10
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.47318968080357354,0,5
+Credit reporting,Account closure,Web,Closed with explanation,No,No,-0.7405320845424139,1,22
+Mortgage,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.7148807588472886,1,6
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.2356910711738954,0,17
+Debt collection,Incorrect information,Web,Closed with explanation,Yes,No,-0.2789491130732805,0,1
+Debt collection,Account closure,Referral,Closed with monetary relief,No,No,-0.7285559313773112,1,22
+Debt collection,Incorrect information,Referral,Closed with explanation,Yes,No,-0.23390433878518477,0,10
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.9475895698426657,1,5
+Debt collection,Incorrect information,Phone,Closed with explanation,Yes,No,-0.38189975432123974,0,3
+Debt collection,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.7502982909838137,1,1
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.9573093370405921,1,8
+Credit card,Customer service delay,Email,Closed with explanation,No,No,-0.5470001627422599,1,40
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.544086283592181,1,22
+Credit card,Payment issue,Phone,Closed with non-monetary relief,Yes,No,-0.2917712383496694,0,8
+Credit card,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.707146504714893,1,8
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.39445297859386264,0,11
+Checking or savings account,Incorrect information,Phone,Closed with non-monetary relief,Yes,Yes,-0.669905784135294,1,14
+Credit card,Unauthorized transaction,Web,Closed with non-monetary relief,No,No,-0.8568087368615019,1,26
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.6006561374602813,0,6
+Checking or savings account,Identity theft,Web,Closed with explanation,No,No,-0.473528307338835,1,27
+Credit card,Incorrect information,Web,Closed with monetary relief,Yes,No,-0.3687473096913806,0,3
+Checking or savings account,Fraud alert,Phone,Closed with monetary relief,Yes,No,-0.27731485003183026,1,7
+Credit reporting,Account closure,Web,Closed with explanation,Yes,No,-0.5867510640065565,0,10
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.7329284498342623,1,3
+Credit reporting,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.7121192718523415,1,12
+Credit card,Fraud alert,Referral,Closed with non-monetary relief,Yes,No,-0.36409728516500955,1,1
+Mortgage,Account closure,Phone,Closed with explanation,Yes,No,-0.7463286098398141,1,14
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.5746551292382704,0,6
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.6700396524507124,1,3
+Money transfer,Payment issue,Web,Closed with explanation,Yes,No,-0.8105341994882936,1,1
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.28388446723848115,0,8
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,No,-0.4471544821704815,0,3
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.49898223264826846,0,13
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.9284791557258394,1,3
+Checking or savings account,Account closure,Web,Closed with explanation,Yes,No,-0.3786585819593901,0,15
+Debt collection,Unauthorized transaction,Web,Closed with explanation,No,No,-0.6030843844272102,1,25
+Checking or savings account,Fee dispute,Email,Closed with explanation,Yes,Yes,-0.24536590651998896,0,1
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.9419841645097325,1,5
+Mortgage,Fraud alert,Web,Closed with explanation,Yes,No,-1.0,1,5
+Mortgage,Unauthorized transaction,Phone,Closed with non-monetary relief,Yes,No,-0.5893834769608104,0,14
+Debt collection,Fraud alert,Phone,Closed with explanation,Yes,No,-0.15461566709274832,1,12
+Credit card,Fraud alert,Web,Closed with explanation,Yes,No,-0.6661641520931055,1,15
+Credit card,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.6646349398249612,1,1
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.4454834280622564,0,2
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,No,No,-0.6079311730558583,1,19
+Credit reporting,Unauthorized transaction,Referral,Closed with non-monetary relief,Yes,Yes,-0.6719358938021875,1,7
+Checking or savings account,Payment issue,Web,Closed with explanation,No,No,-0.14532426807531193,1,15
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.7367145348721498,1,7
+Credit card,Account closure,Web,In progress,Yes,No,-0.721895387450744,1,1
+Credit card,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,No,-0.454279754613377,0,7
+Checking or savings account,Incorrect information,Web,Closed with non-monetary relief,No,Yes,-0.4391465498400042,1,26
+Credit card,Incorrect information,Web,In progress,Yes,No,-0.15700288828486852,0,3
+Mortgage,Fraud alert,Phone,Closed with non-monetary relief,No,Yes,-0.8909336963058117,1,28
+Mortgage,Fraud alert,Web,Closed with explanation,No,Yes,-0.9317595528455699,1,34
+Checking or savings account,Account closure,Referral,Closed with non-monetary relief,No,No,-0.639627688014093,1,20
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.40482349382966815,0,1
+Credit reporting,Fraud alert,Web,Closed with monetary relief,Yes,No,-0.6205956868922613,1,15
+Credit card,Customer service delay,Web,Closed with non-monetary relief,Yes,No,-0.8167792598832524,1,7
+Credit card,Payment issue,Web,Closed with explanation,Yes,Yes,-0.8216186586813807,1,7
+Credit reporting,Unauthorized transaction,Web,In progress,Yes,No,-0.5941311816943607,0,4
+Credit reporting,Incorrect information,Web,Closed with non-monetary relief,Yes,Yes,-0.3950220748306314,0,13
+Debt collection,Fraud alert,Phone,Closed with explanation,Yes,No,-1.0,1,9
+Credit card,Account closure,Web,Closed with explanation,Yes,No,-0.03911179948537735,0,1
+Checking or savings account,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.35249983845402527,0,6
+Checking or savings account,Fraud alert,Web,Closed with non-monetary relief,No,Yes,-0.14712669949485058,1,18
+Credit reporting,Customer service delay,Referral,In progress,Yes,No,-0.4693252088737051,0,6
+Credit card,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.2622887996324498,0,4
+Debt collection,Incorrect information,Web,Closed with explanation,No,No,-0.49298238840387754,1,27
+Debt collection,Customer service delay,Phone,In progress,Yes,Yes,-0.26325691314953503,0,12
+Credit reporting,Account closure,Web,Closed with explanation,Yes,No,-0.7002375309179797,1,11
+Mortgage,Incorrect information,Web,Closed with non-monetary relief,No,Yes,-0.3488289399512253,1,27
+Debt collection,Account closure,Email,Closed with explanation,Yes,Yes,-0.7375898702124833,1,7
+Credit card,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.3520673167591787,0,10
+Checking or savings account,Customer service delay,Referral,Closed with monetary relief,Yes,No,-0.5114824902463648,0,19
+Checking or savings account,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.16374356030006054,0,1
+Debt collection,Customer service delay,Referral,Closed with explanation,No,Yes,-0.3029302044163943,1,30
+Credit reporting,Incorrect information,Referral,Closed with explanation,Yes,No,-0.16399020069430442,0,7
+Credit card,Account closure,Phone,Closed with explanation,Yes,No,0.0964455800029339,0,9
+Mortgage,Fee dispute,Phone,Closed with monetary relief,Yes,No,-0.05763326917897854,0,13
+Credit card,Fee dispute,Phone,Closed with explanation,Yes,No,-0.09435872822854724,0,15
+Credit card,Incorrect information,Referral,Closed with explanation,Yes,No,-0.34822395323557176,0,8
+Credit card,Incorrect information,Web,Closed with explanation,Yes,No,0.3283423127027359,0,19
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-1.0,1,1
+Debt collection,Account closure,Phone,Closed with explanation,Yes,No,-0.29407659312748513,0,3
+Credit reporting,Incorrect information,Web,In progress,Yes,No,-0.5598836126837974,0,7
+Checking or savings account,Payment issue,Web,Closed with explanation,No,No,-0.5515233624777036,1,28
+Checking or savings account,Unauthorized transaction,Phone,Closed with non-monetary relief,Yes,Yes,-1.0,1,8
+Credit card,Fraud alert,Phone,Closed with explanation,Yes,No,-0.3993177677374039,1,5
+Credit card,Payment issue,Web,Closed with explanation,No,No,-0.31343396912847776,1,25
+Mortgage,Identity theft,Phone,Closed with explanation,Yes,No,-1.0,1,14
+Checking or savings account,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.6376808382026489,0,4
+Checking or savings account,Account closure,Web,Closed with explanation,Yes,No,-0.998141122178848,1,7
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.6685512327488222,1,5
+Checking or savings account,Fraud alert,Web,Closed with explanation,No,Yes,-0.6565449417349402,1,32
+Checking or savings account,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.7781087556732653,1,6
+Debt collection,Identity theft,Referral,Closed with non-monetary relief,No,Yes,-1.0,1,20
+Credit card,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.44166870029938515,0,1
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.8534796176691918,1,1
+Checking or savings account,Incorrect information,Email,In progress,Yes,Yes,-0.545443126467505,0,2
+Money transfer,Account closure,Phone,Closed with explanation,No,Yes,-0.6608276481090158,1,31
+Credit reporting,Account closure,Web,Closed with non-monetary relief,No,No,-0.21634613768960925,1,28
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.15296309819712045,0,9
+Credit card,Account closure,Web,Closed with explanation,Yes,No,-0.1138925946237504,0,12
+Credit card,Fee dispute,Web,Closed with explanation,Yes,Yes,-0.038944865172464926,0,2
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.7237576796182262,1,7
+Checking or savings account,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.5392458917468798,0,4
+Money transfer,Account closure,Email,Closed with explanation,Yes,No,-0.46642706411860946,0,12
+Credit reporting,Account closure,Web,Closed with non-monetary relief,Yes,No,-0.6774491377901687,1,13
+Money transfer,Customer service delay,Web,Closed with non-monetary relief,Yes,No,-0.9178481343735834,1,7
+Debt collection,Identity theft,Web,Closed with explanation,No,Yes,-1.0,1,25
+Money transfer,Fraud alert,Phone,Closed with non-monetary relief,Yes,No,-0.7943326616947362,1,13
+Debt collection,Identity theft,Web,Closed with monetary relief,Yes,No,-0.9134684992225873,1,7
+Mortgage,Customer service delay,Web,Closed with monetary relief,Yes,No,-0.40938299172048426,0,4
+Credit reporting,Account closure,Web,Closed with monetary relief,Yes,Yes,-0.5209844789065234,0,10
+Mortgage,Fee dispute,Web,Closed with monetary relief,Yes,No,-0.41303828487588023,0,6
+Checking or savings account,Unauthorized transaction,Email,Closed with explanation,Yes,No,-0.9330485891918281,1,8
+Credit reporting,Fraud alert,Phone,Closed with non-monetary relief,No,No,-0.4001188238305219,1,19
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,No,-0.4932738288130577,0,1
+Debt collection,Incorrect information,Referral,Closed with explanation,Yes,No,-0.5171983924498751,0,1
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.5723066095872612,0,6
+Credit reporting,Fee dispute,Web,Closed with explanation,No,No,-0.33816600043514655,1,29
+Credit card,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.1663339734894464,0,14
+Checking or savings account,Incorrect information,Web,In progress,Yes,No,-0.32850216256657777,0,15
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.49170831684393407,0,1
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.9554039291121428,1,5
+Credit reporting,Incorrect information,Referral,Closed with non-monetary relief,Yes,No,-0.9486748367654871,1,6
+Money transfer,Unauthorized transaction,Web,Closed with monetary relief,Yes,Yes,-0.6456759507093328,0,10
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.5671857221883707,0,11
+Checking or savings account,Payment issue,Phone,Closed with explanation,Yes,Yes,-0.39897616204749353,0,5
+Debt collection,Incorrect information,Web,Closed with explanation,Yes,No,-0.8944422555779181,1,11
+Credit card,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.2663508530968781,0,12
+Credit card,Fraud alert,Web,Closed with explanation,Yes,No,-0.5759328362203909,1,6
+Checking or savings account,Payment issue,Referral,Closed with explanation,Yes,No,-0.15621563097087987,0,5
+Credit reporting,Payment issue,Web,Closed with explanation,No,Yes,-0.557133700078734,1,26
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.5491230746227582,1,6
+Credit reporting,Fee dispute,Web,Closed with explanation,Yes,Yes,-0.3045612062498302,0,9
+Credit reporting,Incorrect information,Web,Closed with monetary relief,Yes,No,-0.5570264913266785,0,8
+Credit card,Payment issue,Web,In progress,Yes,Yes,-0.22792135405422592,0,4
+Mortgage,Fraud alert,Web,Closed with explanation,Yes,No,-0.4936996306375465,1,8
+Credit card,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.6136689020426749,0,15
+Money transfer,Incorrect information,Web,Closed with monetary relief,Yes,No,-0.30708218456657826,0,5
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.32574250582084663,0,12
+Money transfer,Incorrect information,Phone,Closed with explanation,No,Yes,-0.17495276540590443,1,22
+Credit card,Fraud alert,Web,Closed with monetary relief,Yes,Yes,-0.7582476994780676,1,1
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.3761576031837327,0,2
+Credit reporting,Payment issue,Phone,Closed with explanation,Yes,Yes,-0.12311236154481686,0,14
+Checking or savings account,Incorrect information,Email,Closed with explanation,Yes,No,-0.30146728847444315,0,16
+Debt collection,Fee dispute,Web,Closed with explanation,Yes,No,-0.47354784197953803,0,9
+Debt collection,Payment issue,Web,Closed with explanation,Yes,No,-0.2536311959186463,0,5
+Credit reporting,Unauthorized transaction,Email,Closed with explanation,Yes,No,-0.7538657320612133,1,11
+Checking or savings account,Account closure,Web,Closed with non-monetary relief,Yes,No,-0.6162017482996969,0,3
+Money transfer,Incorrect information,Email,Closed with explanation,Yes,No,-0.014782152356298484,0,6
+Money transfer,Unauthorized transaction,Web,Closed with monetary relief,Yes,Yes,-0.7649020571652052,1,9
+Mortgage,Fraud alert,Web,Closed with explanation,Yes,Yes,-0.6050082763096607,1,9
+Mortgage,Payment issue,Web,Closed with explanation,No,No,-0.11664795498950992,1,18
+Money transfer,Identity theft,Web,Closed with explanation,Yes,No,-0.7215222663113485,1,2
+Credit card,Incorrect information,Web,In progress,Yes,No,-0.3314246594458753,0,1
+Credit card,Incorrect information,Web,Closed with explanation,No,No,-0.258517492825016,1,16
+Money transfer,Unauthorized transaction,Phone,In progress,Yes,Yes,-0.6390820456806195,0,10
+Checking or savings account,Incorrect information,Web,Closed with monetary relief,Yes,No,-0.3721299349553959,0,1
+Credit reporting,Incorrect information,Web,In progress,No,No,-0.7796166933527398,1,28
+Credit reporting,Customer service delay,Web,In progress,Yes,No,-0.6966058335532158,1,10
+Credit card,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.8920554655098858,1,12
+Debt collection,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.41056925631106345,0,18
+Mortgage,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.7238764738104965,1,13
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.26771642700333415,0,6
+Money transfer,Payment issue,Web,Closed with explanation,Yes,No,-0.41171278133637135,0,5
+Credit card,Incorrect information,Web,Closed with explanation,Yes,No,-0.4663496220403088,0,9
+Mortgage,Fraud alert,Email,Closed with explanation,Yes,No,-0.886982257450408,1,9
+Credit reporting,Unauthorized transaction,Web,Closed with monetary relief,Yes,No,-1.0,1,6
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-1.0,1,8
+Credit card,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.7637687477354314,1,1
+Money transfer,Identity theft,Phone,Closed with explanation,Yes,No,-0.7693538885962543,1,1
+Debt collection,Fee dispute,Referral,Closed with explanation,Yes,No,-0.3129215202571397,0,6
+Checking or savings account,Incorrect information,Web,Closed with monetary relief,Yes,No,-0.5929283844441262,0,12
+Mortgage,Customer service delay,Phone,In progress,Yes,No,-0.36886400846372586,0,8
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.3241163520592073,0,8
+Credit reporting,Fraud alert,Web,Closed with explanation,Yes,No,-0.9256957399562448,1,5
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.3529889123334403,0,11
+Checking or savings account,Customer service delay,Phone,Closed with non-monetary relief,Yes,No,-0.4836158162773167,0,13
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,Yes,-0.798133206232466,1,5
+Credit reporting,Account closure,Phone,Closed with non-monetary relief,Yes,Yes,-1.0,1,18
+Checking or savings account,Fraud alert,Referral,Closed with non-monetary relief,Yes,Yes,-0.8457933490288737,1,5
+Credit card,Incorrect information,Referral,Closed with explanation,No,No,-0.3721583495964317,1,23
+Credit card,Fraud alert,Web,In progress,Yes,No,-0.4407865458065655,1,12
+Debt collection,Identity theft,Email,Closed with explanation,No,No,-0.9910278677788772,1,27
+Credit reporting,Identity theft,Referral,Closed with explanation,Yes,No,-0.6501819555453624,1,12
+Mortgage,Unauthorized transaction,Web,Closed with explanation,No,No,-0.5871039658191859,1,16
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.4787031337296249,1,12
+Credit card,Incorrect information,Web,Closed with explanation,Yes,No,-0.877478019471752,1,1
+Checking or savings account,Customer service delay,Phone,Closed with explanation,Yes,No,-0.6317436896583668,0,10
+Credit reporting,Account closure,Web,Closed with non-monetary relief,No,No,-0.9648206486005916,1,22
+Credit reporting,Unauthorized transaction,Phone,Closed with explanation,Yes,Yes,-0.37407871546910076,0,9
+Checking or savings account,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,No,-1.0,1,11
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.6892039198368843,1,2
+Checking or savings account,Account closure,Web,Closed with non-monetary relief,No,No,-0.4224354842100306,1,32
+Credit reporting,Customer service delay,Phone,Closed with non-monetary relief,Yes,No,-0.6606807356883085,1,11
+Credit reporting,Incorrect information,Email,Closed with explanation,Yes,Yes,-0.6528369500222782,1,10
+Credit card,Payment issue,Referral,Closed with explanation,Yes,No,-0.16852478700479143,0,8
+Checking or savings account,Fraud alert,Web,Closed with explanation,Yes,No,-0.8932412204182902,1,13
+Mortgage,Incorrect information,Email,Closed with explanation,Yes,No,-0.8300612135490192,1,10
+Money transfer,Incorrect information,Referral,Closed with explanation,Yes,No,-0.2921368377239103,0,7
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.49270029019305556,0,3
+Debt collection,Account closure,Web,Closed with explanation,Yes,Yes,-0.6170492895076987,0,13
+Credit reporting,Payment issue,Web,Closed with monetary relief,Yes,No,-0.39274563240725857,0,5
+Debt collection,Fraud alert,Phone,In progress,Yes,No,-0.521809860737771,1,4
+Checking or savings account,Customer service delay,Referral,Closed with explanation,Yes,No,-0.9870606566306792,1,5
+Debt collection,Identity theft,Referral,Closed with explanation,No,No,-0.8041141729372092,1,25
+Credit card,Identity theft,Web,Closed with monetary relief,Yes,No,-0.7990532218573687,1,6
+Credit reporting,Account closure,Phone,Closed with explanation,Yes,No,-0.7151198380620948,1,9
+Checking or savings account,Identity theft,Web,Closed with non-monetary relief,No,Yes,-0.5754075255760919,1,19
+Money transfer,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.9231387379125311,1,6
+Credit card,Customer service delay,Web,Closed with explanation,Yes,No,-0.8324709070647924,1,17
+Checking or savings account,Identity theft,Phone,Closed with explanation,Yes,Yes,-0.7297271799245346,1,3
+Money transfer,Payment issue,Referral,Closed with explanation,Yes,No,-0.49031762534551926,0,2
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.7166106215157324,1,32
+Debt collection,Fraud alert,Referral,Closed with explanation,Yes,No,-0.9621139824228959,1,6
+Checking or savings account,Unauthorized transaction,Referral,Closed with explanation,Yes,No,-0.6337187566599349,0,1
+Checking or savings account,Identity theft,Referral,Closed with non-monetary relief,Yes,No,-0.7665926544373207,1,6
+Mortgage,Payment issue,Web,Closed with explanation,Yes,No,-0.5929590701253851,0,11
+Debt collection,Fraud alert,Web,Closed with explanation,Yes,No,-1.0,1,5
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,No,-1.0,1,1
+Credit reporting,Identity theft,Phone,Closed with explanation,Yes,No,-1.0,1,7
+Mortgage,Incorrect information,Referral,Closed with explanation,No,No,-0.2811743680466654,1,36
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,No,-0.5857383282897577,0,5
+Mortgage,Identity theft,Phone,Closed with explanation,Yes,Yes,-0.6234465236135447,1,1
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.6137354323562735,1,13
+Credit reporting,Fee dispute,Web,Closed with explanation,Yes,No,0.0030483257961049226,0,4
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.4698516057351584,0,9
+Credit card,Unauthorized transaction,Phone,Closed with non-monetary relief,Yes,Yes,-0.527562207460356,0,14
+Checking or savings account,Fraud alert,Web,Closed with explanation,Yes,No,-0.5614327539744012,1,7
+Mortgage,Customer service delay,Web,Closed with non-monetary relief,No,Yes,-0.696004183523041,1,28
+Debt collection,Fee dispute,Web,In progress,Yes,Yes,0.22320927828890524,0,13
+Credit reporting,Unauthorized transaction,Email,Closed with explanation,Yes,Yes,-0.4765215452034771,0,8
+Credit reporting,Fee dispute,Web,Closed with explanation,Yes,No,-0.29945579856856597,0,5
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.48017263255852355,0,12
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,No,-0.6554709166943707,1,10
+Money transfer,Payment issue,Web,Closed with monetary relief,Yes,No,-0.5883826307835998,0,8
+Mortgage,Fee dispute,Referral,Closed with explanation,Yes,No,-0.4783416010026375,0,9
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.28873329412452065,0,9
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,Yes,-0.10294085577072173,0,11
+Checking or savings account,Payment issue,Phone,Closed with non-monetary relief,Yes,No,-0.9368757435753016,1,11
+Debt collection,Payment issue,Web,Closed with explanation,No,No,-0.7857611906255484,1,21
+Mortgage,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.7637450944686652,1,6
+Money transfer,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.3333156500251347,0,1
+Credit reporting,Incorrect information,Web,In progress,Yes,No,-0.513059219444761,0,1
+Debt collection,Account closure,Phone,Closed with explanation,Yes,No,-0.3184427949641364,0,1
+Checking or savings account,Customer service delay,Web,Closed with non-monetary relief,Yes,No,-0.23310063765187988,0,3
+Credit card,Identity theft,Web,Closed with explanation,Yes,Yes,-0.7950355733092371,1,9
+Money transfer,Fraud alert,Web,Closed with monetary relief,Yes,No,-0.4914945998582149,1,2
+Checking or savings account,Unauthorized transaction,Web,In progress,Yes,No,-1.0,1,8
+Checking or savings account,Incorrect information,Web,Closed with monetary relief,Yes,Yes,-0.2854584608883801,0,7
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.6848421038444078,1,10
+Credit reporting,Payment issue,Web,In progress,Yes,No,-0.17102080529878325,0,12
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,No,-0.3682091481644056,0,1
+Mortgage,Identity theft,Web,Closed with explanation,Yes,No,-0.04155351115667916,1,14
+Credit reporting,Account closure,Web,Closed with explanation,Yes,Yes,-0.6635312564166977,1,12
+Checking or savings account,Account closure,Phone,Closed with explanation,Yes,No,-0.7045728238577849,1,10
+Credit card,Fee dispute,Web,Closed with explanation,Yes,No,-0.29540098982430707,0,11
+Checking or savings account,Identity theft,Web,Closed with explanation,Yes,Yes,-1.0,1,7
+Mortgage,Incorrect information,Phone,Closed with non-monetary relief,Yes,No,-0.6965768523662426,1,6
+Debt collection,Customer service delay,Web,Closed with explanation,Yes,No,-0.6743806333266886,1,14
+Credit reporting,Identity theft,Web,Closed with explanation,Yes,No,-0.4557326184031884,1,14
+Debt collection,Fee dispute,Referral,Closed with explanation,Yes,No,-0.20902599204655706,0,15
+Checking or savings account,Customer service delay,Phone,Closed with explanation,Yes,Yes,-0.2868286916247392,0,1
+Credit reporting,Customer service delay,Phone,Closed with explanation,Yes,No,-0.5492445455424817,0,14
+Money transfer,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.6301201830756561,0,4
+Credit reporting,Fraud alert,Web,Closed with explanation,No,Yes,-0.6423505974529065,1,32
+Debt collection,Customer service delay,Web,Closed with explanation,No,Yes,-0.5623655028459151,1,28
+Checking or savings account,Incorrect information,Email,Closed with explanation,No,No,-0.6073650526707465,1,24
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.6920276958113639,1,1
+Credit card,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.7375119430121428,1,12
+Credit card,Identity theft,Phone,Closed with explanation,Yes,Yes,-0.7337767395044867,1,19
+Credit reporting,Incorrect information,Web,Closed with explanation,No,Yes,-0.6077694129587339,1,25
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.6517023236854488,1,5
+Mortgage,Incorrect information,Web,Closed with explanation,Yes,No,-0.6262159972730491,0,7
+Credit card,Identity theft,Web,Closed with monetary relief,Yes,No,-0.7616138230916017,1,5
+Money transfer,Identity theft,Web,Closed with explanation,No,No,-0.7938978599704581,1,22
+Credit card,Payment issue,Web,Closed with explanation,Yes,Yes,-0.0708618260354294,0,8
+Credit reporting,Incorrect information,Referral,Closed with non-monetary relief,Yes,Yes,-0.2745598495714845,0,10
+Money transfer,Fee dispute,Web,Closed with explanation,Yes,No,0.17442277480866697,0,4
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.3512658844256058,0,13
+Money transfer,Incorrect information,Web,Closed with explanation,Yes,No,-0.27502472519943255,0,9
+Checking or savings account,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.17975539653072387,0,8
+Checking or savings account,Incorrect information,Referral,Closed with explanation,Yes,No,-0.2715235738703584,0,6
+Debt collection,Payment issue,Email,Closed with explanation,Yes,No,-0.662941637911598,1,6
+Money transfer,Customer service delay,Web,Closed with explanation,Yes,No,-0.5400910106590145,0,13
+Debt collection,Fraud alert,Web,Closed with explanation,Yes,No,-0.4704891994980769,1,19
+Money transfer,Payment issue,Web,Closed with explanation,No,No,-0.8169824666724839,1,22
+Money transfer,Account closure,Web,Closed with explanation,Yes,No,-0.28660308205092655,0,2
+Money transfer,Incorrect information,Phone,Closed with explanation,Yes,Yes,-0.2030954420583647,0,10
+Credit reporting,Identity theft,Phone,Closed with non-monetary relief,Yes,Yes,-1.0,1,8
+Credit reporting,Payment issue,Web,Closed with explanation,Yes,No,-0.4122032505624619,0,10
+Mortgage,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.6118289165226386,0,7
+Credit card,Customer service delay,Web,Closed with explanation,Yes,Yes,-0.514096490195491,0,8
+Debt collection,Customer service delay,Web,Closed with non-monetary relief,No,No,-0.9297335600191547,1,26
+Debt collection,Customer service delay,Email,Closed with explanation,Yes,Yes,-0.6877841620680636,1,10
+Checking or savings account,Identity theft,Web,Closed with non-monetary relief,Yes,No,-0.5620890447295083,1,8
+Money transfer,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.10380189736456702,0,3
+Checking or savings account,Customer service delay,Email,Closed with explanation,Yes,Yes,-0.5170354049423114,0,22
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,Yes,-0.18929590809314928,0,12
+Credit card,Unauthorized transaction,Phone,In progress,Yes,No,-0.5756252529486477,0,1
+Checking or savings account,Incorrect information,Phone,Closed with explanation,Yes,No,-0.47997285248401617,0,8
+Checking or savings account,Fee dispute,Web,Closed with monetary relief,No,Yes,-0.10029658576523864,1,16
+Debt collection,Identity theft,Phone,Closed with explanation,Yes,No,-0.9324983712548969,1,7
+Checking or savings account,Customer service delay,Web,Closed with explanation,Yes,No,-0.7531442323501549,1,12
+Checking or savings account,Incorrect information,Referral,Closed with explanation,Yes,No,-0.17163840806679737,0,5
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.5635055851956607,1,28
+Credit card,Unauthorized transaction,Web,Closed with monetary relief,Yes,No,-0.22165399059557728,0,8
+Checking or savings account,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.30594888822137334,0,12
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.8854733148218313,1,14
+Money transfer,Fraud alert,Web,Closed with explanation,Yes,No,-0.4667063282224667,1,7
+Credit card,Payment issue,Referral,Closed with non-monetary relief,Yes,No,-0.6117878318873502,0,5
+Credit card,Payment issue,Web,Closed with explanation,Yes,No,-0.7704811810080197,1,18
+Credit card,Customer service delay,Referral,Closed with monetary relief,Yes,No,-0.2878943718442178,0,5
+Credit card,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,No,-0.3402179782106173,0,20
+Credit reporting,Incorrect information,Referral,Closed with explanation,Yes,Yes,-0.8029174922955001,1,1
+Credit reporting,Unauthorized transaction,Phone,Closed with explanation,Yes,No,-0.2614909664813917,0,10
+Credit reporting,Incorrect information,Phone,Closed with explanation,Yes,No,-0.8090781151595159,1,3
+Mortgage,Customer service delay,Referral,Closed with explanation,Yes,No,-0.6000804090929118,0,6
+Credit reporting,Fee dispute,Referral,Closed with explanation,Yes,No,-0.5321529677368027,0,3
+Debt collection,Unauthorized transaction,Phone,Closed with explanation,Yes,Yes,-0.8076054429505792,1,6
+Money transfer,Customer service delay,Web,Closed with explanation,No,Yes,-0.4964125808187111,1,20
+Money transfer,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,Yes,-0.3897924214295498,0,9
+Mortgage,Identity theft,Web,Closed with explanation,No,Yes,-0.6658587753771402,1,17
+Credit card,Unauthorized transaction,Web,Closed with explanation,No,No,-0.8352177955032278,1,23
+Checking or savings account,Incorrect information,Phone,Closed with non-monetary relief,No,Yes,-0.533324758826943,1,29
+Checking or savings account,Fee dispute,Web,Closed with explanation,Yes,No,-0.42907743205231663,0,16
+Money transfer,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.502694994610422,0,9
+Money transfer,Customer service delay,Referral,Closed with explanation,No,Yes,-0.9416835724063402,1,21
+Mortgage,Incorrect information,Email,Closed with explanation,Yes,No,-0.49565780265917175,0,1
+Mortgage,Customer service delay,Phone,Closed with explanation,Yes,No,-0.8130928779684556,1,7
+Credit card,Identity theft,Referral,Closed with monetary relief,Yes,No,-0.63390345861014,1,5
+Checking or savings account,Incorrect information,Web,Closed with explanation,No,Yes,-0.24784864151666336,1,26
+Money transfer,Account closure,Web,Closed with explanation,Yes,No,-0.8193692315194223,1,1
+Credit reporting,Unauthorized transaction,Web,Closed with non-monetary relief,No,No,-0.9886536394558596,1,30
+Money transfer,Fraud alert,Web,Closed with non-monetary relief,No,Yes,-1.0,1,27
+Credit card,Account closure,Web,In progress,Yes,Yes,-0.8675684756584743,1,13
+Debt collection,Payment issue,Web,Closed with explanation,Yes,No,-0.5502634777588342,0,11
+Credit card,Payment issue,Referral,Closed with non-monetary relief,Yes,No,-0.371863346316239,0,2
+Mortgage,Identity theft,Referral,Closed with explanation,Yes,No,-0.9650880718918298,1,1
+Credit card,Account closure,Web,Closed with explanation,Yes,Yes,-0.33489608670765725,0,4
+Debt collection,Payment issue,Web,In progress,Yes,Yes,-0.5841471807084675,0,5
+Credit card,Identity theft,Web,Closed with explanation,No,Yes,-0.7032083541251609,1,18
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,Yes,No,-0.8008770332178968,1,6
+Mortgage,Account closure,Referral,Closed with explanation,Yes,No,-0.9721580154142386,1,7
+Debt collection,Fee dispute,Web,Closed with explanation,Yes,No,-0.43960842200074024,0,5
+Debt collection,Unauthorized transaction,Phone,Closed with explanation,Yes,Yes,-0.7657552570247127,1,13
+Credit reporting,Customer service delay,Phone,In progress,Yes,No,-0.5178000601609976,0,10
+Credit card,Account closure,Referral,Closed with explanation,Yes,No,-0.396593019436391,0,1
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,No,-0.34030312152807096,0,1
+Money transfer,Fee dispute,Referral,Closed with explanation,Yes,No,-0.4045054418674222,0,7
+Money transfer,Fraud alert,Web,Closed with non-monetary relief,Yes,No,-0.5789003645254263,1,11
+Credit card,Incorrect information,Web,Closed with explanation,Yes,Yes,-0.26917932875941664,0,4
+Credit card,Account closure,Web,Closed with non-monetary relief,Yes,Yes,-0.18990551976163456,0,4
+Credit reporting,Customer service delay,Email,Closed with non-monetary relief,Yes,No,-0.8033534775516631,1,6
+Credit reporting,Incorrect information,Web,Closed with explanation,Yes,No,-0.5376578345975631,0,1
+Credit reporting,Customer service delay,Phone,Closed with explanation,Yes,Yes,-0.5914309922298003,0,11
+Credit reporting,Unauthorized transaction,Web,Closed with explanation,No,No,-0.6570119374049564,1,29
+Mortgage,Unauthorized transaction,Phone,Closed with explanation,No,No,-0.642442025057121,1,29
+Credit reporting,Customer service delay,Web,Closed with explanation,Yes,No,-0.6325753496090144,0,6
+Credit card,Payment issue,Web,Closed with explanation,Yes,Yes,0.07606442183463147,0,13
+Credit reporting,Customer service delay,Web,Closed with non-monetary relief,Yes,No,-0.2653250862298483,0,15
+Credit card,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,Yes,-0.38001618912722224,0,1
+Debt collection,Unauthorized transaction,Web,Closed with non-monetary relief,Yes,Yes,-0.6227853459279946,0,10
+Credit card,Unauthorized transaction,Web,Closed with explanation,No,Yes,-0.5494976095694009,1,27
+Mortgage,Account closure,Web,Closed with non-monetary relief,Yes,Yes,-0.34171244729860684,0,16
+Money transfer,Account closure,Web,Closed with non-monetary relief,Yes,No,-0.5404123813934846,0,6
+Credit card,Identity theft,Web,Closed with explanation,Yes,Yes,-0.3681821685281534,1,7
+Debt collection,Fraud alert,Web,Closed with explanation,No,Yes,-0.877717625519718,1,30
+Money transfer,Customer service delay,Phone,Closed with explanation,Yes,No,-0.6315421618354058,0,9
+Money transfer,Fee dispute,Web,Closed with non-monetary relief,Yes,No,-0.16747853129980575,0,1
+Credit reporting,Payment issue,Web,Closed with monetary relief,Yes,Yes,-0.41142219323027035,0,13
+Credit card,Incorrect information,Web,Closed with non-monetary relief,Yes,No,-0.463146806481318,0,3
+Money transfer,Customer service delay,Web,Closed with explanation,Yes,No,-0.38345842403409813,0,11
+Credit card,Identity theft,Web,Closed with explanation,Yes,No,-0.9338674224539147,1,22
+Credit reporting,Account closure,Phone,Closed with explanation,Yes,No,-0.7282842488931095,1,6
+Credit reporting,Unauthorized transaction,Referral,Closed with explanation,Yes,No,-0.34876501079002314,0,5
+Mortgage,Account closure,Web,Closed with explanation,Yes,No,-0.08935308579421097,0,10
+Money transfer,Identity theft,Referral,Closed with explanation,Yes,No,-0.8051922498152698,1,11
+Checking or savings account,Payment issue,Web,Closed with explanation,Yes,No,-0.14630570459543174,0,9
+Credit reporting,Payment issue,Phone,Closed with non-monetary relief,Yes,No,-0.17438301884709,0,9
