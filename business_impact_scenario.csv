@@ -1,0 +1,7 @@
+Metric,Scenario
+Annual complaint/support cases,"100,000"
+Manual triage minutes per case,8
+AI-assisted triage minutes per case,5
+Estimated annual hours saved,"5,000"
+Example analyst hourly cost,$35
+Estimated annual labor value,"$175,000"

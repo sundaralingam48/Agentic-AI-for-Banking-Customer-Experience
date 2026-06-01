@@ -1,0 +1,19 @@
+Segment Type,Segment,Records,Recall,F1 Score
+Channel,Web,139,1.0,1.0
+Channel,Phone,46,1.0,1.0
+Channel,Referral,16,1.0,1.0
+Channel,Email,12,1.0,1.0
+Issue,Incorrect information,35,1.0,1.0
+Issue,Customer service delay,34,1.0,1.0
+Issue,Unauthorized transaction,30,1.0,1.0
+Issue,Payment issue,28,1.0,1.0
+Issue,Fraud alert,26,1.0,1.0
+Issue,Identity theft,24,1.0,1.0
+Issue,Fee dispute,21,1.0,1.0
+Issue,Account closure,15,1.0,1.0
+Product,Checking or savings account,54,1.0,1.0
+Product,Credit reporting,48,1.0,1.0
+Product,Credit card,46,1.0,1.0
+Product,Debt collection,25,1.0,1.0
+Product,Mortgage,25,1.0,1.0
+Product,Money transfer,15,1.0,1.0
